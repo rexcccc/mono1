@@ -24,7 +24,7 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.20'
+          gradle-version: '9.2.0'
 
       - name: Find project folder and build
         run: |
